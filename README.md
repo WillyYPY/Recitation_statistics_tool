@@ -1,0 +1,3 @@
+下载后将班级同学名单添加到list.txt文件中即可使用；
+recite_pro为recite添加查找功能的新版本
+如果您想重新编译以改变操作键的键位可以使用button_test.exe程序查看键盘键位
